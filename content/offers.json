@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "title": "عرض تجريبي — للتأكد من عمل المحرر",
+    "organization": "مكتب محاماة (تجربة)",
+    "city": "مراكش",
+    "description": "هذا عرض تجريبي للتأكد من أن المحرر يعمل. سيتم حذفه.",
+    "deadline": "20 دجنبر 2026",
+    "link": "test@example.com",
+    "image": "assets/uploads/1-ULYCGHWJ.jpg"
+  }
+]
