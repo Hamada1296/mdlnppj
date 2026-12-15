@@ -1,0 +1,91 @@
+media:
+  input: assets/uploads
+  output: assets/uploads
+
+content:
+  - name: offers
+    label: عروض التدريب
+    type: file
+    path: content/offers.json
+    list: true
+    fields:
+      - name: title
+        label: العنوان
+        type: string
+        required: true
+      - name: organization
+        label: المؤسسة
+        type: string
+      - name: city
+        label: المدينة
+        type: string
+      - name: description
+        label: الوصف
+        type: text
+      - name: deadline
+        label: آخر أجل للترشح
+        type: string
+      - name: link
+        label: رابط أو بريد الترشح
+        type: string
+      - name: image
+        label: صورة
+        type: image
+
+  - name: activities
+    label: الندوات والأنشطة
+    type: file
+    path: content/activities.json
+    list: true
+    fields:
+      - name: title
+        label: العنوان
+        type: string
+        required: true
+      - name: label
+        label: نوع النشاط
+        type: string
+      - name: date
+        label: التاريخ
+        type: string
+      - name: place
+        label: المكان
+        type: string
+      - name: description
+        label: الوصف
+        type: text
+      - name: gallery
+        label: الصور
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: الصورة
+            type: image
+          - name: alt
+            label: وصف الصورة
+            type: string
+
+  - name: site
+    label: نصوص الصفحة
+    type: file
+    path: content/site.json
+    fields:
+      - name: email
+        label: البريد الإلكتروني
+        type: string
+      - name: address
+        label: العنوان
+        type: string
+      - name: conditions
+        label: شروط الترشح
+        type: text
+      - name: documents
+        label: الوثائق المطلوبة
+        type: text
+      - name: period
+        label: فترة الترشح
+        type: text
+      - name: places
+        label: عدد المقاعد
+        type: text
