@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
@@ -69,4 +69,1095 @@
         #D4AF37 72%,
         #9E7B1C 100%
       );
-      background-size: 24
+      background-size: 240% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: goldShimmer 5.5s linear infinite, gentleFloat 4.5s ease-in-out infinite;
+      filter: drop-shadow(0 4px 22px rgba(212, 175, 55, 0.24));
+    }
+
+    @keyframes goldShimmer {
+      0% { background-position: 0% center; }
+      100% { background-position: 240% center; }
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    .gold-sweep-line {
+      position: relative;
+      height: 3px;
+      width: min(360px, 78%);
+      margin: 1.15rem auto 0;
+      background: rgba(212, 175, 55, 0.2);
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+
+    .gold-sweep-line::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, #F4DC8B, #D4AF37, transparent);
+      animation: lineGlide 3.2s ease-in-out infinite;
+    }
+
+    @keyframes lineGlide {
+      0% { transform: translateX(220%); }
+      100% { transform: translateX(-140%); }
+    }
+
+    .hero-surface {
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, rgba(212, 175, 55, 0.14) 0%, rgba(12, 12, 16, 0) 70%),
+        linear-gradient(180deg, #0B0B0F 0%, #070709 100%);
+    }
+
+    .gold-panel {
+      background: linear-gradient(180deg, rgba(24, 24, 31, 0.96) 0%, rgba(15, 15, 20, 0.98) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.26);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55);
+    }
+
+    .gold-card {
+      background: #131319;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .gold-card:hover {
+      border-color: rgba(212, 175, 55, 0.55);
+      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .nav-box {
+      background: #14141A;
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      color: #F4EFE4;
+      transition: all 0.22s ease;
+    }
+
+    .nav-box:hover {
+      border-color: #F2D880;
+      background: rgba(212, 175, 55, 0.12);
+      color: #FFF4CC;
+      transform: translateY(-1px);
+    }
+
+    .nav-box.is-active {
+      background: linear-gradient(135deg, #E5C158 0%, #D4AF37 55%, #B59024 100%);
+      border-color: #FAF0C8;
+      color: #09090B;
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.32);
+    }
+
+    .nav-box.is-active .nav-icon,
+    .nav-box.is-active .nav-badge {
+      color: #09090B;
+    }
+
+    .nav-box.is-active .nav-badge {
+      background: rgba(9, 9, 11, 0.15);
+      border-color: rgba(9, 9, 11, 0.22);
+    }
+
+    .research-group {
+      background: rgba(212, 175, 55, 0.05);
+      border: 1px solid rgba(212, 175, 55, 0.34);
+    }
+
+    .panel-reveal {
+      animation: panelFade 0.28s ease-out;
+    }
+
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sem-pill {
+      background: #17171E;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      color: #DCD4C4;
+      transition: all 0.2s ease;
+    }
+
+    .sem-pill:hover {
+      border-color: #D4AF37;
+      color: #F2D880;
+    }
+
+    .sem-pill.is-active {
+      background: #D4AF37;
+      border-color: #F2D880;
+      color: #09090B;
+      font-weight: 800;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animated-master-title,
+      .gold-sweep-line::after,
+      .panel-reveal {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-gold-500 selection:text-obsidian-950">
+
+  <header class="hero-surface relative border-b border-gold-500/25 overflow-hidden">
+    <svg aria-hidden="true" class="pointer-events-none select-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[540px] max-w-[92vw] h-auto opacity-[0.05]" viewBox="0 0 240 240" fill="none">
+      <circle cx="120" cy="120" r="108" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <circle cx="120" cy="120" r="88" stroke="#D4AF37" stroke-width="1"/>
+      <path d="M120 42V188M82 188H158M62 82H178" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+      <path d="M62 82L44 130H80L62 82ZM178 82L160 130H196L178 82Z" stroke="#D4AF37" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="120" cy="42" r="6" fill="#D4AF37"/>
+      <circle cx="62" cy="82" r="4" fill="#D4AF37"/>
+      <circle cx="178" cy="82" r="4" fill="#D4AF37"/>
+    </svg>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-9 sm:pt-11 sm:pb-11 text-center">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-obsidian-800/90 border border-gold-500/35 text-xs sm:text-sm font-semibold text-gold-300 mb-5">
+        <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+        <span>جامعة القاضي عياض</span>
+        <span class="text-gold-600">•</span>
+        <span>كلية العلوم القانونية والسياسية بقلعة السراغنة</span>
+      </div>
+
+      <h1 class="animated-master-title font-cairo font-black text-3xl sm:text-4xl md:text-5xl lg:text-[3.35rem] leading-[1.35] tracking-normal max-w-5xl mx-auto">
+        ماستر قانون المنازعات ورقمنة الممارسات المهنية والقضائية
+      </h1>
+
+      <div class="gold-sweep-line" aria-hidden="true"></div>
+
+      <p dir="ltr" class="mt-4 text-[11px] sm:text-xs md:text-sm font-semibold tracking-wider text-gold-300/85 uppercase max-w-4xl mx-auto">
+        MASTER DROIT DES LITIGES ET NUMÉRISATION DES PRATIQUES PROFESSIONNELLES ET JUDICIAIRES (M.D.L.N.P.P.J)
+      </p>
+
+      <p class="mt-3 text-sm sm:text-base text-stone-300 max-w-3xl mx-auto leading-relaxed">
+        البوابة الرسمية للتعريف بالماستر وبرنامجه الدراسي، الندوات والأنشطة العلمية، والبحوث الجامعية من أطروحات ورسائل وعروض.
+      </p>
+    </div>
+  </header>
+
+  <nav aria-label="التنقل الرئيسي في بوابة الماستر" class="sticky top-0 z-40 bg-obsidian-950/95 backdrop-blur-md border-b border-gold-500/30 shadow-[0_10px_30px_rgba(0,0,0,0.7)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 items-stretch">
+
+        <button
+          type="button"
+          data-nav-target="about"
+          class="nav-box is-active lg:col-span-3 rounded-xl px-4 py-3.5 flex items-center justify-between gap-3 text-right cursor-pointer"
+        >
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="nav-icon shrink-0 w-9 h-9 rounded-lg bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+              </svg>
+            </span>
+            <div class="truncate">
+              <span class="block text-base font-extrabold leading-tight">حول الماستر</span>
+              <span class="block text-[11px] opacity-80 mt-0.5">التعريف، البرنامج، الأهداف</span>
+            </div>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-nav-target="seminars"
+          class="nav-box lg:col-span-3 rounded-xl px-4 py-3.5 flex items-center justify-between gap-3 text-right cursor-pointer"
+        >
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="nav-icon shrink-0 w-9 h-9 rounded-lg bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+              </svg>
+            </span>
+            <div class="truncate">
+              <span class="block text-base font-extrabold leading-tight">ندوات والأنشطة</span>
+              <span class="block text-[11px] opacity-80 mt-0.5">الأيام الدراسية واللقاءات</span>
+            </div>
+          </div>
+          <span id="count-seminars" class="nav-badge shrink-0 text-xs font-bold px-2.5 py-0.5 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300">2</span>
+        </button>
+
+        <div class="research-group lg:col-span-6 rounded-xl p-2.5 flex flex-col justify-center">
+          <div class="flex items-center justify-between px-1.5 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-4 rounded-full bg-gold-400"></span>
+              <span class="text-xs sm:text-sm font-extrabold text-gold-300 tracking-wide">البحوث الجامعية</span>
+            </div>
+            <span class="text-[11px] text-stone-400">اختر الخانة المطلوبة</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            <button
+              type="button"
+              data-nav-target="theses"
+              class="nav-box rounded-lg px-2.5 py-2.5 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2 cursor-pointer"
+            >
+              <svg class="nav-icon w-4 h-4 shrink-0 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342"/>
+              </svg>
+              <span class="text-sm font-extrabold">أطروحات</span>
+              <span id="count-theses" class="nav-badge text-[11px] font-bold px-2 py-0.5 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300">0</span>
+            </button>
+
+            <button
+              type="button"
+              data-nav-target="memoirs"
+              class="nav-box rounded-lg px-2.5 py-2.5 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2 cursor-pointer"
+            >
+              <svg class="nav-icon w-4 h-4 shrink-0 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+              <span class="text-sm font-extrabold">رسائل</span>
+              <span id="count-memoirs" class="nav-badge text-[11px] font-bold px-2 py-0.5 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300">0</span>
+            </button>
+
+            <button
+              type="button"
+              data-nav-target="presentations"
+              class="nav-box rounded-lg px-2.5 py-2.5 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2 cursor-pointer"
+            >
+              <svg class="nav-icon w-4 h-4 shrink-0 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+              </svg>
+              <span class="text-sm font-extrabold">عروض</span>
+              <span id="count-presentations" class="nav-badge text-[11px] font-bold px-2 py-0.5 rounded-full bg-gold-500/15 border border-gold-500/30 text-gold-300">10</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+
+    <section id="view-about" class="view-section panel-reveal space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8 gold-panel rounded-2xl p-6 sm:p-8">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-1.5 h-7 rounded-full bg-gradient-to-b from-gold-300 to-gold-600"></span>
+            <h2 class="text-2xl sm:text-3xl font-black text-gold-300">تعريف بالماستر</h2>
+          </div>
+          <p class="text-stone-200 leading-8 text-base sm:text-[17px]">
+            يُعد <strong>ماستر قانون المنازعات ورقمنة الممارسات المهنية والقضائية</strong> تكويناً أكاديمياً معمقاً يمتد على
+            <span class="text-gold-300 font-bold">سنتين دراسيتين (4 فصول)</span>، ومفتوحاً في وجه الحاصلين على الإجازة في القانون العام أو القانون الخاص أو ما يعادلهما. يجمع هذا المسلك بين التأهيل النظري المعمق في المساطر القضائية ومختلف أنواع المنازعات، وبين التدريب التطبيقي واكتساب المهارات الرقمية المرتبطة بتحديث منظومة العدالة.
+          </p>
+          <div class="mt-6 pt-5 border-t border-gold-500/20">
+            <h3 class="text-sm font-extrabold text-gold-400 mb-3">المنافذ المهنية والعلمية للتكوين</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-obsidian-900 border border-gold-500/25 text-xs sm:text-sm text-stone-200">ولوج المهن القضائية</span>
+              <span class="px-3 py-1.5 rounded-lg bg-obsidian-900 border border-gold-500/25 text-xs sm:text-sm text-stone-200">الانخراط في المهن القانونية</span>
+              <span class="px-3 py-1.5 rounded-lg bg-obsidian-900 border border-gold-500/25 text-xs sm:text-sm text-stone-200">الإدارات والمؤسسات العمومية</span>
+              <span class="px-3 py-1.5 rounded-lg bg-obsidian-900 border border-gold-500/25 text-xs sm:text-sm text-stone-200">القطاع الخاص والمقاولات</span>
+              <span class="px-3 py-1.5 rounded-lg bg-obsidian-900 border border-gold-500/25 text-xs sm:text-sm text-stone-200">المجال الرقمي القانوني</span>
+              <span class="px-3 py-1.5 rounded-lg bg-obsidian-900 border border-gold-500/25 text-xs sm:text-sm text-stone-200">مواصلة البحث في سلك الدكتوراه</span>
+              <span class="px-3 py-1.5 rounded-lg bg-obsidian-900 border border-gold-500/25 text-xs sm:text-sm text-stone-200">تحديث الإدارة القضائية</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 gold-panel rounded-2xl p-6 space-y-4">
+          <h3 class="text-lg font-extrabold text-gold-300 border-b border-gold-500/25 pb-3">بطاقة تقنية للماستر</h3>
+          <dl class="space-y-3.5 text-sm">
+            <div class="border-b border-gold-500/15 pb-3">
+              <dt class="text-gold-400 font-bold text-xs mb-0.5">المؤسسة</dt>
+              <dd class="text-stone-100 font-semibold">كلية العلوم القانونية والسياسية، قلعة السراغنة</dd>
+            </div>
+            <div class="border-b border-gold-500/15 pb-3">
+              <dt class="text-gold-400 font-bold text-xs mb-0.5">الجامعة</dt>
+              <dd class="text-stone-100 font-semibold">جامعة القاضي عياض</dd>
+            </div>
+            <div class="border-b border-gold-500/15 pb-3">
+              <dt class="text-gold-400 font-bold text-xs mb-0.5">المنسق البيداغوجي</dt>
+              <dd class="text-stone-100 font-semibold">الدكتور رضوان الطيبي، أستاذ محاضر مؤهل</dd>
+            </div>
+            <div class="border-b border-gold-500/15 pb-3">
+              <dt class="text-gold-400 font-bold text-xs mb-0.5">مدة التكوين</dt>
+              <dd class="text-stone-100 font-semibold">سنتان دراسيتان (أربع فصول)</dd>
+            </div>
+            <div>
+              <dt class="text-gold-400 font-bold text-xs mb-1">المرجع الرسمي بالجامعة</dt>
+              <dd>
+                <a
+                  href="https://www.uca.ma/ar/formations/%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D8%B9%D8%A7%D8%AA-%D9%88%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D8%A7%D8%B1%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D8%A9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-gold-300 hover:text-gold-200 underline underline-offset-4 font-semibold"
+                >
+                  <span>صفحة التكوين بموقع جامعة القاضي عياض</span>
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
+                  </svg>
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="gold-panel rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+          <div class="flex items-center gap-3">
+            <span class="w-1.5 h-7 rounded-full bg-gradient-to-b from-gold-300 to-gold-600"></span>
+            <h2 class="text-2xl font-black text-gold-300">البرنامج الدراسي (الفصول الأربعة)</h2>
+          </div>
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="فصول الماستر">
+            <button type="button" data-sem="all" class="sem-pill is-active px-3.5 py-1.5 rounded-lg text-xs sm:text-sm cursor-pointer">الكل</button>
+            <button type="button" data-sem="s1" class="sem-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm cursor-pointer">الفصل الأول</button>
+            <button type="button" data-sem="s2" class="sem-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm cursor-pointer">الفصل الثاني</button>
+            <button type="button" data-sem="s3" class="sem-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm cursor-pointer">الفصل الثالث</button>
+            <button type="button" data-sem="s4" class="sem-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm cursor-pointer">الفصل الرابع</button>
+          </div>
+        </div>
+        <div id="curriculum-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 gold-panel rounded-2xl p-6 sm:p-8">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="w-1.5 h-7 rounded-full bg-gradient-to-b from-gold-300 to-gold-600"></span>
+            <h2 class="text-xl sm:text-2xl font-black text-gold-300">أهداف التكوين</h2>
+          </div>
+          <ol class="space-y-3 text-sm sm:text-base text-stone-200">
+            <li class="flex items-start gap-3">
+              <span class="shrink-0 w-6 h-6 rounded-full bg-gold-500/20 border border-gold-500/45 text-gold-300 font-extrabold text-xs flex items-center justify-center mt-0.5">1</span>
+              <span>تكوين أطر مؤهلة ومتخصصة في مجال المنازعات القانونية والقضائية.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="shrink-0 w-6 h-6 rounded-full bg-gold-500/20 border border-gold-500/45 text-gold-300 font-extrabold text-xs flex items-center justify-center mt-0.5">2</span>
+              <span>الإلمام الدقيق بالمساطر القضائية والتشريعات الوطنية ذات الصلة.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="shrink-0 w-6 h-6 rounded-full bg-gold-500/20 border border-gold-500/45 text-gold-300 font-extrabold text-xs flex items-center justify-center mt-0.5">3</span>
+              <span>تعزيز الكفاءات الرقمية في الممارسات المهنية والقضائية.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="shrink-0 w-6 h-6 rounded-full bg-gold-500/20 border border-gold-500/45 text-gold-300 font-extrabold text-xs flex items-center justify-center mt-0.5">4</span>
+              <span>تنمية الحس العملي والمهني لدى الطلبة عبر التداريب الميدانية.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="shrink-0 w-6 h-6 rounded-full bg-gold-500/20 border border-gold-500/45 text-gold-300 font-extrabold text-xs flex items-center justify-center mt-0.5">5</span>
+              <span>تشجيع البحث العلمي في العدالة الرقمية، التقاضي الإلكتروني، وحماية المعطيات.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="shrink-0 w-6 h-6 rounded-full bg-gold-500/20 border border-gold-500/45 text-gold-300 font-extrabold text-xs flex items-center justify-center mt-0.5">6</span>
+              <span>تأهيل الخريجين للاندماج في سوق الشغل أو استكمال الدراسة في سلك الدكتوراه.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="shrink-0 w-6 h-6 rounded-full bg-gold-500/20 border border-gold-500/45 text-gold-300 font-extrabold text-xs flex items-center justify-center mt-0.5">7</span>
+              <span>المساهمة الفاعلة في تحديث الإدارة القضائية والرفع من نجاعتها.</span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="lg:col-span-5 space-y-5">
+          <div class="gold-panel rounded-2xl p-6">
+            <h3 class="text-lg font-extrabold text-gold-300 mb-2">آفاق استكمال الدراسة (الدكتوراه)</h3>
+            <p class="text-sm text-stone-300 leading-7">
+              يؤهل الماستر خريجيه للترشح لولوج <strong class="text-stone-100">سلك الدكتوراه في القانون العام أو القانون الخاص</strong> وفق شروط الانتقاء المعتمدة، وإنجاز أبحاث معمقة في المنازعات، التحول الرقمي، المهن القانونية، والحكامة القانونية.
+            </p>
+          </div>
+
+          <div class="gold-panel rounded-2xl p-6">
+            <h3 class="text-lg font-extrabold text-gold-300 mb-2">شروط الترشح وعروض التدريب</h3>
+            <ul class="text-sm text-stone-300 space-y-2 leading-6">
+              <li><strong class="text-gold-400">الشهادة المطلوبة:</strong> الإجازة في القانون العام أو الإجازة في القانون الخاص (أو ما يعادلهما).</li>
+              <li><strong class="text-gold-400">عروض التدريب:</strong> لا توجد عروض تدريب منشورة حالياً، وسيتم نشرها هنا فور توفرها.</li>
+            </ul>
+          </div>
+
+          <div class="gold-panel rounded-2xl p-6">
+            <h3 class="text-lg font-extrabold text-gold-300 mb-3">التواصل مع الماستر</h3>
+            <div class="space-y-2.5 text-sm">
+              <div class="flex items-center justify-between gap-2 bg-obsidian-900 border border-gold-500/20 rounded-xl px-3.5 py-2.5">
+                <a href="mailto:mastermdinppj@gmail.com" dir="ltr" class="text-gold-300 font-semibold hover:text-gold-200 truncate">mastermdinppj@gmail.com</a>
+                <button type="button" id="copy-email-btn" class="shrink-0 text-xs font-bold px-2.5 py-1 rounded-lg bg-gold-500/15 border border-gold-500/35 text-gold-300 hover:bg-gold-500 hover:text-obsidian-950 transition cursor-pointer">
+                  نسخ
+                </button>
+              </div>
+              <p class="text-stone-400 text-xs">العنوان: كلية العلوم القانونية والسياسية، قلعة السراغنة، 43000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-seminars" class="view-section hidden panel-reveal space-y-6">
+      <div class="gold-panel rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+          <div class="flex items-center gap-3 mb-2">
+            <span class="w-1.5 h-7 rounded-full bg-gradient-to-b from-gold-300 to-gold-600"></span>
+            <h2 class="text-2xl sm:text-3xl font-black text-gold-300">الندوات والأنشطة العلمية</h2>
+          </div>
+          <p class="text-sm sm:text-base text-stone-300">
+            أرشيف الأيام الدراسية، الندوات الوطنية والدولية، واللقاءات التواصلية التي ينظمها الماستر.
+          </p>
+        </div>
+        <div class="w-full sm:w-64">
+          <input
+            type="search"
+            id="search-seminars"
+            placeholder="ابحث في الندوات والأنشطة..."
+            class="w-full rounded-xl bg-obsidian-900 border border-gold-500/30 px-4 py-2.5 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-gold-400"
+          />
+        </div>
+      </div>
+
+      <div id="seminars-list" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </section>
+
+    <section id="view-theses" class="view-section hidden panel-reveal space-y-6">
+      <div class="gold-panel rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+          <span class="inline-block text-xs font-bold text-gold-400 bg-gold-500/10 border border-gold-500/30 px-3 py-1 rounded-full mb-2">البحوث الجامعية</span>
+          <div class="flex items-center gap-3">
+            <span class="w-1.5 h-7 rounded-full bg-gradient-to-b from-gold-300 to-gold-600"></span>
+            <h2 class="text-2xl sm:text-3xl font-black text-gold-300">أطروحات الدكتوراه</h2>
+          </div>
+          <p class="text-sm sm:text-base text-stone-300 mt-1.5">
+            فضاء مخصص لفهرسة ونشر أطروحات الدكتوراه المرتبطة بقانون المنازعات ورقمنة الممارسات المهنية والقضائية.
+          </p>
+        </div>
+        <div class="w-full sm:w-64">
+          <input
+            type="search"
+            id="search-theses"
+            placeholder="ابحث في الأطروحات..."
+            class="w-full rounded-xl bg-obsidian-900 border border-gold-500/30 px-4 py-2.5 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-gold-400"
+          />
+        </div>
+      </div>
+
+      <div id="theses-list"></div>
+    </section>
+
+    <section id="view-memoirs" class="view-section hidden panel-reveal space-y-6">
+      <div class="gold-panel rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+          <span class="inline-block text-xs font-bold text-gold-400 bg-gold-500/10 border border-gold-500/30 px-3 py-1 rounded-full mb-2">البحوث الجامعية</span>
+          <div class="flex items-center gap-3">
+            <span class="w-1.5 h-7 rounded-full bg-gradient-to-b from-gold-300 to-gold-600"></span>
+            <h2 class="text-2xl sm:text-3xl font-black text-gold-300">رسائل الماستر</h2>
+          </div>
+          <p class="text-sm sm:text-base text-stone-300 mt-1.5">
+            فضاء مخصص لعرض وتحميل رسائل نهاية الدراسة التي أعدها طلبة الماستر.
+          </p>
+        </div>
+        <div class="w-full sm:w-64">
+          <input
+            type="search"
+            id="search-memoirs"
+            placeholder="ابحث في الرسائل..."
+            class="w-full rounded-xl bg-obsidian-900 border border-gold-500/30 px-4 py-2.5 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-gold-400"
+          />
+        </div>
+      </div>
+
+      <div id="memoirs-list"></div>
+    </section>
+
+    <section id="view-presentations" class="view-section hidden panel-reveal space-y-6">
+      <div class="gold-panel rounded-2xl p-6 sm:p-8 space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div>
+            <span class="inline-block text-xs font-bold text-gold-400 bg-gold-500/10 border border-gold-500/30 px-3 py-1 rounded-full mb-2">البحوث الجامعية</span>
+            <div class="flex items-center gap-3">
+              <span class="w-1.5 h-7 rounded-full bg-gradient-to-b from-gold-300 to-gold-600"></span>
+              <h2 class="text-2xl sm:text-3xl font-black text-gold-300">عروض الطلبة</h2>
+            </div>
+            <p class="text-sm sm:text-base text-stone-300 mt-1.5">
+              عروض وبحوث طلبة الماستر في وحدة المنازعات الإدارية (السنة الجامعية 2026/2027) بإشراف الدكتور رضوان الطيبي.
+            </p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2.5 w-full lg:w-auto">
+            <input
+              type="search"
+              id="search-presentations"
+              placeholder="ابحث بعنوان العرض..."
+              class="w-full sm:w-64 rounded-xl bg-obsidian-900 border border-gold-500/30 px-4 py-2.5 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-gold-400"
+            />
+            <div class="flex items-center gap-1.5 bg-obsidian-900 p-1 rounded-xl border border-gold-500/25">
+              <button type="button" data-pres-filter="all" class="pres-filter sem-pill is-active px-3 py-1.5 rounded-lg text-xs cursor-pointer">الكل</button>
+              <button type="button" data-pres-filter="عرض" class="pres-filter sem-pill px-3 py-1.5 rounded-lg text-xs cursor-pointer">عروض</button>
+              <button type="button" data-pres-filter="بحث" class="pres-filter sem-pill px-3 py-1.5 rounded-lg text-xs cursor-pointer">بحوث</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="presentations-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+  </main>
+
+  <footer class="mt-auto border-t border-gold-500/20 bg-obsidian-900/90">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-stone-400">
+      <p class="text-center sm:text-right">
+        <span class="text-gold-300 font-bold">ماستر قانون المنازعات ورقمنة الممارسات المهنية والقضائية</span> — كلية العلوم القانونية والسياسية بقلعة السراغنة، جامعة القاضي عياض.
+      </p>
+      <p class="text-stone-500">نسخة محدثة • دجنبر 2026</p>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 left-5 z-50 hidden px-4 py-2.5 rounded-xl bg-gold-500 text-obsidian-950 font-extrabold text-sm shadow-xl"></div>
+
+  <script>
+    const PORTAL_DATA = {
+      curriculum: [
+        {
+          id: 's1',
+          title: 'الفصل الأول',
+          modules: [
+            'القانون المدني المعمق',
+            'القانون القضائي الخاص',
+            'المنازعات الأسرية',
+            'القضاء المالي',
+            'التوثيق وأخلاقيات المهن القضائية',
+            'اللغة الإنجليزية',
+            'فن المرافعة'
+          ]
+        },
+        {
+          id: 's2',
+          title: 'الفصل الثاني',
+          modules: [
+            'المنازعات الجنائية',
+            'مساطر معالجة صعوبات المقاولة',
+            'وسائل الإثبات وطرق التنفيذ',
+            'منازعات العقارية والتعمير',
+            'المنازعات الدستورية',
+            'الثقافة المقاولاتية وتقنيات التواصل',
+            'منهجية البحث العلمي'
+          ]
+        },
+        {
+          id: 's3',
+          title: 'الفصل الثالث',
+          modules: [
+            'الإدارة الرقمية والذكاء الاصطناعي',
+            'منازعات الشغل',
+            'المنازعات الضريبية',
+            'المنازعات الإدارية',
+            'الوسائل البديلة لحل المنازعات',
+            'تدبير منازعات الجماعات الترابية',
+            'المنازعات البيئية'
+          ]
+        },
+        {
+          id: 's4',
+          title: 'الفصل الرابع',
+          modules: [
+            'مشروع نهاية الدراسة (إعداد ومناقشة رسالة الماستر)'
+          ]
+        }
+      ],
+
+      seminars: [
+        {
+          id: 'sem-1',
+          type: 'يوم دراسي',
+          title: 'العلوم القانونية وسؤال المنهج والمنهجية في ظل التحول الرقمي',
+          date: 'السبت 12 دجنبر 2026',
+          location: 'كلية العلوم القانونية والسياسية، قلعة السراغنة',
+          summary: 'يوم دراسي علمي حول تجديد مناهج البحث القانوني وآليات الاشتغال الأكاديمي في سياق الرقمنة والتحول التكنولوجي.'
+        },
+        {
+          id: 'sem-2',
+          type: 'لقاء تواصلي',
+          title: 'اللقاء التواصلي مع الفوج الثاني من طلبة الماستر',
+          date: 'الجمعة 23 أكتوبر 2026',
+          location: 'كلية العلوم القانونية والسياسية، قلعة السراغنة',
+          summary: 'لقاء افتتاحي جمع الفريق البيداغوجي للماستر بطلبة الفوج الثاني للتعريف بالمسار الأكاديمي والبرنامج الدراسي وتوجيهات البحث.'
+        }
+      ],
+
+      // خانة الأطروحات — جاهزة لإضافة البيانات لاحقاً
+      theses: [],
+
+      // خانة الرسائل — جاهزة لإضافة البيانات لاحقاً
+      memoirs: [],
+
+      // خانة العروض
+      presentations: [
+        {
+          id: 'p1',
+          type: 'عرض',
+          title: 'تطبيق قواعد قانون المسطرة المدنية في المنازعات الإدارية – دراسة في ضوء القانون 58.25',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/masratiyya-madaniyya-58-25.pdf'
+        },
+        {
+          id: 'p2',
+          type: 'عرض',
+          title: 'مبدأ المشروعية كأساس للرقابة على أعمال الإدارة',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/mabda-mashruiyya.pdf'
+        },
+        {
+          id: 'p3',
+          type: 'عرض',
+          title: 'مجال المسؤولية في دعوى التعويض أمام القضاء الإداري',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/masouliyya-tawid.pdf'
+        },
+        {
+          id: 'p4',
+          type: 'عرض',
+          title: 'رقابة القضاء الإداري على أعمال الضبط الإداري',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/dabt-idari.pdf'
+        },
+        {
+          id: 'p5',
+          type: 'عرض',
+          title: 'منازعات الصفقات العمومية بين القضاء الإداري والتحكيم',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/safaqat-tahkim.pdf'
+        },
+        {
+          id: 'p6',
+          type: 'عرض',
+          title: 'المنازعات الإدارية المتعلقة بالوظيفة العمومية',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/wazifa-omumiyya.pdf'
+        },
+        {
+          id: 'p7',
+          type: 'عرض',
+          title: 'خصوصيات دعاوى نزع الملكية من أجل المنفعة العامة',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/naz-milkiyya.pdf'
+        },
+        {
+          id: 'p8',
+          type: 'عرض',
+          title: 'الرقابة القضائية على السلطة التقديرية للإدارة',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/sulta-taqdiriyya.pdf'
+        },
+        {
+          id: 'p9',
+          type: 'عرض',
+          title: 'الرقابة القضائية على انتخابات الجماعات الترابية',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/intikhabat-jamaat-turabiyya.pdf'
+        },
+        {
+          id: 'p10',
+          type: 'بحث',
+          title: 'خصوصيات دعاوى نزع الملكية من أجل المنفعة العامة',
+          module: 'وحدة المنازعات الإدارية',
+          supervisor: 'د. رضوان الطيبي',
+          year: '2026/2027',
+          pdfUrl: 'https://hamada1296.github.io/mdlnppj/assets/uploads/naz-milkiyya-bahth.pdf'
+        }
+      ]
+    };
+
+    const state = {
+      activeView: 'about',
+      selectedSemester: 'all',
+      seminarQuery: '',
+      thesisQuery: '',
+      memoirQuery: '',
+      presentationQuery: '',
+      presentationType: 'all'
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2600);
+    }
+
+    function updateCounters() {
+      document.getElementById('count-seminars').textContent = PORTAL_DATA.seminars.length;
+      document.getElementById('count-theses').textContent = PORTAL_DATA.theses.length;
+      document.getElementById('count-memoirs').textContent = PORTAL_DATA.memoirs.length;
+      document.getElementById('count-presentations').textContent = PORTAL_DATA.presentations.length;
+    }
+
+    function setActiveView(viewId, shouldScroll) {
+      const validViews = ['about', 'seminars', 'theses', 'memoirs', 'presentations'];
+      if (!validViews.includes(viewId)) viewId = 'about';
+      state.activeView = viewId;
+
+      document.querySelectorAll('.view-section').forEach((sec) => {
+        if (sec.id === 'view-' + viewId) {
+          sec.classList.remove('hidden');
+        } else {
+          sec.classList.add('hidden');
+        }
+      });
+
+      document.querySelectorAll('[data-nav-target]').forEach((btn) => {
+        const isCurrent = btn.getAttribute('data-nav-target') === viewId;
+        btn.classList.toggle('is-active', isCurrent);
+        btn.setAttribute('aria-current', isCurrent ? 'page' : 'false');
+      });
+
+      try {
+        history.replaceState(null, '', '#' + viewId);
+      } catch (e) {}
+
+      if (shouldScroll) {
+        const mainEl = document.getElementById('main-content');
+        if (mainEl) {
+          mainEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    }
+
+    function renderCurriculum() {
+      const grid = document.getElementById('curriculum-grid');
+      if (!grid) return;
+
+      const items = state.selectedSemester === 'all'
+        ? PORTAL_DATA.curriculum
+        : PORTAL_DATA.curriculum.filter((s) => s.id === state.selectedSemester);
+
+      grid.innerHTML = items.map((sem) => `
+        <article class="gold-card rounded-xl p-5">
+          <div class="flex items-center justify-between border-b border-gold-500/20 pb-3 mb-3.5">
+            <h3 class="text-lg font-extrabold text-gold-300">${escapeHtml(sem.title)}</h3>
+            <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-gold-500/15 text-gold-300 border border-gold-500/30">
+              ${sem.modules.length} ${sem.modules.length === 1 ? 'وحدة' : 'وحدات'}
+            </span>
+          </div>
+          <ul class="space-y-2 text-sm text-stone-200">
+            ${sem.modules.map((mod) => `
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 shrink-0"></span>
+                <span>${escapeHtml(mod)}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </article>
+      `).join('');
+    }
+
+    function renderSeminars() {
+      const container = document.getElementById('seminars-list');
+      if (!container) return;
+
+      const q = state.seminarQuery.trim().toLowerCase();
+      const filtered = PORTAL_DATA.seminars.filter((item) => {
+        if (!q) return true;
+        return (
+          item.title.toLowerCase().includes(q) ||
+          item.type.toLowerCase().includes(q) ||
+          item.location.toLowerCase().includes(q) ||
+          item.summary.toLowerCase().includes(q)
+        );
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="md:col-span-2 gold-panel rounded-2xl p-10 text-center">
+            <p class="text-gold-300 font-bold text-lg">لا توجد نتائج مطابقة للبحث</p>
+            <p class="text-stone-400 text-sm mt-1">جرّب كلمات مفتاحية أخرى أو امسح خانة البحث.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map((item) => `
+        <article class="gold-card rounded-2xl p-6 flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-gold-500/15 text-gold-300 border border-gold-500/35">
+                ${escapeHtml(item.type)}
+              </span>
+              <span class="text-xs font-semibold text-gold-400">${escapeHtml(item.date)}</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-stone-100 leading-snug mb-2.5">
+              ${escapeHtml(item.title)}
+            </h3>
+            <p class="text-sm text-stone-300 leading-7">${escapeHtml(item.summary)}</p>
+          </div>
+          <div class="pt-3 border-t border-gold-500/15 flex items-center gap-2 text-xs text-stone-400">
+            <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+            </svg>
+            <span>${escapeHtml(item.location)}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderAcademicCollection(containerId, items, query, labelSingular, labelPlural) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+
+      const q = query.trim().toLowerCase();
+      const filtered = items.filter((item) => {
+        if (!q) return true;
+        return (
+          (item.title || '').toLowerCase().includes(q) ||
+          (item.author || '').toLowerCase().includes(q) ||
+          (item.supervisor || '').toLowerCase().includes(q)
+        );
+      });
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="gold-panel rounded-2xl p-8 sm:p-12 text-center border-dashed border-gold-500/40">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-gold-500/15 border border-gold-500/35 flex items-center justify-center text-gold-300">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-extrabold text-gold-300 mb-2">خانة ${escapeHtml(labelPlural)} جاهزة لاستقبال المعطيات</h3>
+            <p class="text-sm sm:text-base text-stone-300 max-w-xl mx-auto leading-7">
+              لم تتم إضافة ${escapeHtml(labelPlural)} بعد. بمجرد تزويدنا بعناوين ${escapeHtml(labelPlural)} وأسماء الباحثين والمشرفين وروابط التحميل، ستظهر هنا بشكل منظم وقابل للبحث والتحميل المباشر.
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="gold-panel rounded-2xl p-10 text-center">
+            <p class="text-gold-300 font-bold text-lg">لا توجد ${escapeHtml(labelPlural)} مطابقة للبحث</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          ${filtered.map((item) => `
+            <article class="gold-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-gold-500/15 text-gold-300 border border-gold-500/35">${escapeHtml(labelSingular)}</span>
+                  ${item.year ? `<span class="text-xs text-stone-400">${escapeHtml(item.year)}</span>` : ''}
+                </div>
+                <h3 class="text-base sm:text-lg font-extrabold text-stone-100 leading-snug mb-2">${escapeHtml(item.title)}</h3>
+                ${item.author ? `<p class="text-xs sm:text-sm text-stone-300">الباحث(ة): <span class="text-gold-300 font-semibold">${escapeHtml(item.author)}</span></p>` : ''}
+                ${item.supervisor ? `<p class="text-xs sm:text-sm text-stone-400 mt-0.5">إشراف: ${escapeHtml(item.supervisor)}</p>` : ''}
+              </div>
+              ${item.pdfUrl ? `
+                <a href="${escapeHtml(item.pdfUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-gold-500/15 border border-gold-500/40 text-gold-300 hover:bg-gold-500 hover:text-obsidian-950 font-bold text-xs sm:text-sm transition">
+                  <span>تحميل PDF</span>
+                </a>
+              ` : ''}
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderPresentations() {
+      const container = document.getElementById('presentations-list');
+      if (!container) return;
+
+      const q = state.presentationQuery.trim().toLowerCase();
+      const filtered = PORTAL_DATA.presentations.filter((item) => {
+        const matchesType = state.presentationType === 'all' || item.type === state.presentationType;
+        const matchesQuery = !q ||
+          item.title.toLowerCase().includes(q) ||
+          item.module.toLowerCase().includes(q) ||
+          item.supervisor.toLowerCase().includes(q);
+        return matchesType && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="md:col-span-2 gold-panel rounded-2xl p-10 text-center">
+            <p class="text-gold-300 font-bold text-lg">لا توجد عروض مطابقة للبحث</p>
+            <p class="text-stone-400 text-sm mt-1">جرّب تغيير الفلتر أو البحث بكلمة أخرى.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map((item, idx) => `
+        <article class="gold-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-md bg-gold-500/20 border border-gold-500/40 text-gold-300 font-extrabold text-xs flex items-center justify-center">${idx + 1}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold ${item.type === 'بحث' ? 'bg-amber-400/20 text-amber-200 border border-amber-400/40' : 'bg-gold-500/15 text-gold-300 border border-gold-500/35'}">
+                  ${escapeHtml(item.type)}
+                </span>
+              </div>
+              <span class="text-xs text-stone-400 font-semibold">${escapeHtml(item.year)}</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-extrabold text-stone-100 leading-relaxed mb-2">
+              ${escapeHtml(item.title)}
+            </h3>
+            <p class="text-xs text-stone-400">
+              ${escapeHtml(item.module)} • إشراف: <span class="text-gold-300 font-semibold">${escapeHtml(item.supervisor)}</span>
+            </p>
+          </div>
+          <div class="pt-3 border-t border-gold-500/15 flex items-center justify-between gap-3">
+            <span class="text-[11px] text-stone-500">ملف PDF جاهز للاطلاع</span>
+            <a
+              href="${escapeHtml(item.pdfUrl)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gold-500/15 border border-gold-500/40 text-gold-300 hover:bg-gold-500 hover:text-obsidian-950 font-bold text-xs transition"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/>
+              </svg>
+              <span>تحميل / قراءة</span>
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateCounters();
+      renderCurriculum();
+      renderSeminars();
+      renderAcademicCollection('theses-list', PORTAL_DATA.theses, state.thesisQuery, 'أطروحة', 'الأطروحات');
+      renderAcademicCollection('memoirs-list', PORTAL_DATA.memoirs, state.memoirQuery, 'رسالة', 'الرسائل');
+      renderPresentations();
+
+      document.querySelectorAll('[data-nav-target]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-nav-target');
+          setActiveView(target, true);
+        });
+      });
+
+      document.querySelectorAll('[data-sem]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.selectedSemester = btn.getAttribute('data-sem');
+          document.querySelectorAll('[data-sem]').forEach((b) => {
+            b.classList.toggle('is-active', b === btn);
+          });
+          renderCurriculum();
+        });
+      });
+
+      const semInput = document.getElementById('search-seminars');
+      if (semInput) {
+        semInput.addEventListener('input', (e) => {
+          state.seminarQuery = e.target.value;
+          renderSeminars();
+        });
+      }
+
+      const thesesInput = document.getElementById('search-theses');
+      if (thesesInput) {
+        thesesInput.addEventListener('input', (e) => {
+          state.thesisQuery = e.target.value;
+          renderAcademicCollection('theses-list', PORTAL_DATA.theses, state.thesisQuery, 'أطروحة', 'الأطروحات');
+        });
+      }
+
+      const memoirsInput = document.getElementById('search-memoirs');
+      if (memoirsInput) {
+        memoirsInput.addEventListener('input', (e) => {
+          state.memoirQuery = e.target.value;
+          renderAcademicCollection('memoirs-list', PORTAL_DATA.memoirs, state.memoirQuery, 'رسالة', 'الرسائل');
+        });
+      }
+
+      const presInput = document.getElementById('search-presentations');
+      if (presInput) {
+        presInput.addEventListener('input', (e) => {
+          state.presentationQuery = e.target.value;
+          renderPresentations();
+        });
+      }
+
+      document.querySelectorAll('[data-pres-filter]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.presentationType = btn.getAttribute('data-pres-filter');
+          document.querySelectorAll('[data-pres-filter]').forEach((b) => {
+            b.classList.toggle('is-active', b === btn);
+          });
+          renderPresentations();
+        });
+      });
+
+      const copyBtn = document.getElementById('copy-email-btn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const email = 'mastermdinppj@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(
+              () => showToast('تم نسخ البريد الإلكتروني بنجاح'),
+              () => fallbackCopy(email)
+            );
+          } else {
+            fallbackCopy(email);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('تم نسخ البريد الإلكتروني بنجاح');
+        } catch (err) {
+          showToast('تعذر النسخ التلقائي');
+        }
+        document.body.removeChild(ta);
+      }
+
+      const initialHash = (window.location.hash || '').replace('#', '');
+      if (initialHash === 'references') {
+        setActiveView('presentations', false);
+      } else if (['about', 'seminars', 'theses', 'memoirs', 'presentations'].includes(initialHash)) {
+        setActiveView(initialHash, false);
+      } else {
+        setActiveView('about', false);
+      }
+    });
+  </script>
+</body>
+</html>
