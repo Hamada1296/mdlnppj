@@ -88,4 +88,28 @@
         '</section>';
     }).join('');
   });
+
+  load('content/references.json').then(function (d) {
+    var ul = document.querySelector('ul[data-live-id="references"]');
+    if (!ul) return;
+    var items = Array.isArray(d) ? d : (d && d.items) || [];
+    if (!items.length) {
+      ul.innerHTML = '<li class="file-list-row"><div class="file-list-summary ms-ref">' +
+        '<p class="file-list-sub">لا توجد مراجع منشورة حالياً.</p></div></li>';
+      return;
+    }
+    ul.innerHTML = items.map(function (r) {
+      var meta = [];
+      if (r.year) meta.push('السنة الجامعية: ' + esc(r.year));
+      var href = asset(r.file);
+      if (href) meta.push('<a class="file-link" href="' + esc(href) + '" download>تحميل PDF</a>');
+      var tag = (r.kind && r.kind !== 'عرض') ? '<p class="file-group-label">' + esc(r.kind) + '</p>' : '';
+      return '<li class="file-list-row"><div class="file-list-summary ms-ref">' +
+        tag +
+        '<p class="file-list-title">' + esc(r.title) + '</p>' +
+        (r.supervisor ? '<p class="file-list-sub">' + esc(r.supervisor) + '</p>' : '') +
+        (meta.length ? '<p class="file-caption">' + meta.join(' · ') + '</p>' : '') +
+        '</div></li>';
+    }).join('');
+  });
 })();

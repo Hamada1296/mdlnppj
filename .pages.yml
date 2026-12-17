@@ -66,6 +66,29 @@ content:
             label: وصف الصورة
             type: string
 
+  - name: references
+    label: مراجع (عروض الطلبة)
+    type: file
+    path: content/references.json
+    list: true
+    fields:
+      - name: title
+        label: العنوان
+        type: string
+        required: true
+      - name: supervisor
+        label: سطر الإشراف
+        type: string
+      - name: year
+        label: السنة الجامعية
+        type: string
+      - name: kind
+        label: نوع العمل (عرض أو بحث)
+        type: string
+      - name: file
+        label: ملف PDF
+        type: file
+
   - name: site
     label: نصوص الصفحة
     type: file
